@@ -31,7 +31,7 @@ A series of defensive investigations developed in a personal Windows lab. The co
 - Npcap driver and persistence-configuration review
 - Windows Security authentication-event investigation
 
-Public case-study releases are being prepared with sanitized documentation and synthetic or appropriately anonymized examples. Raw endpoint evidence, personal account details, host identifiers, and internal integrity records are not published.
+**Published case study:** [SOC-INV-003 — Windows Authentication Investigation](case-studies/SOC-INV-003-Windows-Authentication-Investigation/README.md). The release contains sanitized documentation only; raw event evidence, personal account details, host identifiers, and internal integrity records are not published.
 
 ## Investigation Standards
 
